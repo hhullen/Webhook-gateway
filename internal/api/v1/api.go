@@ -30,7 +30,7 @@ type ILogger interface {
 }
 
 type ILimiter interface {
-	Allow(key string, perSecond int) (bool, error)
+	Allow(ctx context.Context, key string, perSecond int) (bool, error)
 }
 
 type IWebhookGatewayService interface {
